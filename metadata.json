@@ -1,0 +1,6 @@
+{
+  "name": "Smart Workspace – Task Allocation & Tracking",
+  "description": "Role-based enterprise workspace for task allocation, atomic single-assignee claiming, progress tracking, and assignment history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

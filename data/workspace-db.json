@@ -1,0 +1,243 @@
+{
+  "nextTaskNumber": 11,
+  "nextAssignmentNumber": 4,
+  "users": [
+    {
+      "userId": "USR001",
+      "username": "admin",
+      "email": "admin@smartworkspace.com",
+      "fullName": "Siddharth Menon",
+      "department": "Executive Operations",
+      "jobTitle": "Workspace Administrator",
+      "passwordHash": "scrypt$f2561022858d1967470d4c70b7f693eb$bbbecd87209d086536011d57fbc384cdce67df28442b5b24c570da10a80c5ca5b1ad7d9c0110cef8908de09f8284d7c11a1aad32433b08456cb9ec3b164ba46a",
+      "role": "ADMIN",
+      "createdAt": "2026-12-19T18:53:16.785Z"
+    },
+    {
+      "userId": "USR002",
+      "username": "ananya",
+      "email": "ananya@smartworkspace.com",
+      "fullName": "Ananya Rao",
+      "department": "Platform Engineering",
+      "jobTitle": "Senior Backend Engineer",
+      "passwordHash": "scrypt$861ecf4bf34fa8b115cdb96abb422f30$84f8c1c27dcefd2f7ffd9f1629859e8d0b8b9182fc345d94d9da02217adb06fd89ebc5184a982b00297ee62f55659ce37cc7dfe5b6b33b8abe0fc3cfe5a45bb3",
+      "role": "EMPLOYEE",
+      "createdAt": "2026-12-19T18:53:16.785Z"
+    },
+    {
+      "userId": "USR003",
+      "username": "rohan",
+      "email": "rohan@smartworkspace.com",
+      "fullName": "Rohan Kulkarni",
+      "department": "Product Engineering",
+      "jobTitle": "Frontend Developer",
+      "passwordHash": "scrypt$861ecf4bf34fa8b115cdb96abb422f30$84f8c1c27dcefd2f7ffd9f1629859e8d0b8b9182fc345d94d9da02217adb06fd89ebc5184a982b00297ee62f55659ce37cc7dfe5b6b33b8abe0fc3cfe5a45bb3",
+      "role": "EMPLOYEE",
+      "createdAt": "2026-12-19T18:53:16.785Z"
+    },
+    {
+      "userId": "USR004",
+      "username": "meera",
+      "email": "meera@smartworkspace.com",
+      "fullName": "Meera Nair",
+      "department": "Quality Assurance",
+      "jobTitle": "QA Automation Lead",
+      "passwordHash": "scrypt$861ecf4bf34fa8b115cdb96abb422f30$84f8c1c27dcefd2f7ffd9f1629859e8d0b8b9182fc345d94d9da02217adb06fd89ebc5184a982b00297ee62f55659ce37cc7dfe5b6b33b8abe0fc3cfe5a45bb3",
+      "role": "EMPLOYEE",
+      "createdAt": "2026-12-19T18:53:16.785Z"
+    },
+    {
+      "userId": "USR005",
+      "username": "vikram",
+      "email": "vikram@smartworkspace.com",
+      "fullName": "Vikram Desai",
+      "department": "Cloud Infrastructure",
+      "jobTitle": "DevOps Engineer",
+      "passwordHash": "scrypt$861ecf4bf34fa8b115cdb96abb422f30$84f8c1c27dcefd2f7ffd9f1629859e8d0b8b9182fc345d94d9da02217adb06fd89ebc5184a982b00297ee62f55659ce37cc7dfe5b6b33b8abe0fc3cfe5a45bb3",
+      "role": "EMPLOYEE",
+      "createdAt": "2026-12-19T18:53:16.785Z"
+    },
+    {
+      "userId": "USR006",
+      "username": "priya",
+      "email": "priya@smartworkspace.com",
+      "fullName": "Priya Sharma",
+      "department": "Business Analytics",
+      "jobTitle": "Data Systems Analyst",
+      "passwordHash": "scrypt$861ecf4bf34fa8b115cdb96abb422f30$84f8c1c27dcefd2f7ffd9f1629859e8d0b8b9182fc345d94d9da02217adb06fd89ebc5184a982b00297ee62f55659ce37cc7dfe5b6b33b8abe0fc3cfe5a45bb3",
+      "role": "EMPLOYEE",
+      "createdAt": "2026-12-19T18:53:16.785Z"
+    }
+  ],
+  "tasks": [
+    {
+      "taskId": "TASK001",
+      "title": "Audit API Rate Limiting Rules",
+      "description": "Review gateway throttling policies across all client-facing REST endpoints and document burst limits for Q1 traffic.",
+      "priority": "CRITICAL",
+      "deadline": "2026-12-21",
+      "status": "AVAILABLE",
+      "createdAt": "2026-12-19T18:53:16.785Z",
+      "updatedAt": "2026-12-19T18:53:16.785Z",
+      "createdBy": "USR001",
+      "category": "Security",
+      "version": 1
+    },
+    {
+      "taskId": "TASK002",
+      "title": "Optimize Quarterly Payroll Export",
+      "description": "Benchmark the CSV export batch job against 50,000 rows and eliminate redundant database joins during generation.",
+      "priority": "HIGH",
+      "deadline": "2026-12-23",
+      "status": "AVAILABLE",
+      "createdAt": "2026-12-19T18:53:16.785Z",
+      "updatedAt": "2026-12-19T18:53:16.785Z",
+      "createdBy": "USR001",
+      "category": "Backend",
+      "version": 1
+    },
+    {
+      "taskId": "TASK003",
+      "title": "Standardize Invoice Email Templates",
+      "description": "Consolidate billing confirmation and overdue reminder layouts with accessible typography and consistent footer links.",
+      "priority": "MEDIUM",
+      "deadline": "2026-12-25",
+      "status": "IN_PROGRESS",
+      "createdAt": "2026-12-19T18:53:16.785Z",
+      "updatedAt": "2026-12-19T19:18:19.114Z",
+      "createdBy": "USR001",
+      "category": "Design",
+      "version": 3
+    },
+    {
+      "taskId": "TASK004",
+      "title": "Automate Regression Smoke Suite",
+      "description": "Add end-to-end assertions covering login validation, role guards, and task status transitions before release freeze.",
+      "priority": "HIGH",
+      "deadline": "2026-12-22",
+      "status": "AVAILABLE",
+      "createdAt": "2026-12-19T18:53:16.785Z",
+      "updatedAt": "2026-12-19T18:53:16.785Z",
+      "createdBy": "USR001",
+      "category": "QA",
+      "version": 1
+    },
+    {
+      "taskId": "TASK005",
+      "title": "Rotate Staging TLS Certificates",
+      "description": "Renew wildcard certificates on staging load balancers and verify zero-downtime handshake across internal services.",
+      "priority": "CRITICAL",
+      "deadline": "2026-12-20",
+      "status": "AVAILABLE",
+      "createdAt": "2026-12-19T18:53:16.785Z",
+      "updatedAt": "2026-12-19T18:53:16.785Z",
+      "createdBy": "USR001",
+      "category": "DevOps",
+      "version": 1
+    },
+    {
+      "taskId": "TASK006",
+      "title": "Reconcile Vendor Onboarding Metrics",
+      "description": "Validate completion funnels across Q4 partner cohorts and flag approval bottlenecks exceeding 48 hours.",
+      "priority": "MEDIUM",
+      "deadline": "2026-12-27",
+      "status": "AVAILABLE",
+      "createdAt": "2026-12-19T18:53:16.785Z",
+      "updatedAt": "2026-12-19T18:53:16.785Z",
+      "createdBy": "USR001",
+      "category": "Analytics",
+      "version": 1
+    },
+    {
+      "taskId": "TASK007",
+      "title": "Implement Keyboard Focus Audit",
+      "description": "Check modal focus trapping, table row navigation, and skip links across all workspace views for accessibility compliance.",
+      "priority": "MEDIUM",
+      "deadline": "2026-12-26",
+      "status": "AVAILABLE",
+      "createdAt": "2026-12-19T18:53:16.785Z",
+      "updatedAt": "2026-12-19T19:19:23.825Z",
+      "createdBy": "USR001",
+      "category": "Frontend",
+      "version": 3
+    },
+    {
+      "taskId": "TASK008",
+      "title": "Archive Deprecated Webhook Logs",
+      "description": "Move delivery logs older than 180 days into cold retention storage while keeping summary counters queryable.",
+      "priority": "LOW",
+      "deadline": "2026-12-31",
+      "status": "SELECTED",
+      "createdAt": "2026-12-19T18:53:16.785Z",
+      "updatedAt": "2026-12-19T19:18:00.666Z",
+      "createdBy": "USR001",
+      "category": "DevOps",
+      "version": 2
+    },
+    {
+      "taskId": "TASK009",
+      "title": "Draft Role Access Review Checklist",
+      "description": "Prepare quarterly permission audit workbook mapping workspace roles to administrative actions for compliance sign-off.",
+      "priority": "LOW",
+      "deadline": "2026-12-29",
+      "status": "AVAILABLE",
+      "createdAt": "2026-12-19T18:53:16.785Z",
+      "updatedAt": "2026-12-19T18:53:16.785Z",
+      "createdBy": "USR001",
+      "category": "Operations",
+      "version": 1
+    },
+    {
+      "taskId": "TASK010",
+      "title": "Benchmark Mobile Dashboard Load Time",
+      "description": "Profile bundle payload and initial data fetch latency on mid-tier devices and recommend top three optimizations.",
+      "priority": "HIGH",
+      "deadline": "2026-12-24",
+      "status": "AVAILABLE",
+      "createdAt": "2026-12-19T18:53:16.785Z",
+      "updatedAt": "2026-12-19T18:53:16.785Z",
+      "createdBy": "USR001",
+      "category": "Frontend",
+      "version": 1
+    }
+  ],
+  "assignments": [
+    {
+      "assignmentId": "ASN0001",
+      "taskId": "TASK003",
+      "userId": "USR004",
+      "assignedAt": "2026-12-19T19:17:52.500Z",
+      "startedAt": "2026-12-19T19:18:19.114Z",
+      "completedAt": null,
+      "endedAt": null,
+      "assignmentStatus": "IN_PROGRESS",
+      "isActive": true,
+      "notes": "Work started by Meera Nair."
+    },
+    {
+      "assignmentId": "ASN0002",
+      "taskId": "TASK008",
+      "userId": "USR004",
+      "assignedAt": "2026-12-19T19:18:00.666Z",
+      "startedAt": null,
+      "completedAt": null,
+      "endedAt": null,
+      "assignmentStatus": "SELECTED",
+      "isActive": true,
+      "notes": "Selected by Meera Nair."
+    },
+    {
+      "assignmentId": "ASN0003",
+      "taskId": "TASK007",
+      "userId": "USR004",
+      "assignedAt": "2026-12-19T19:18:02.029Z",
+      "startedAt": null,
+      "completedAt": null,
+      "endedAt": "2026-12-19T19:19:23.825Z",
+      "assignmentStatus": "UNASSIGNED",
+      "isActive": false,
+      "notes": "Retrieved and unassigned by Siddharth Menon."
+    }
+  ],
+  "passwordResets": []
+}
